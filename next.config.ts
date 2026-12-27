@@ -16,6 +16,11 @@ const nextConfig: NextConfig = {
         protocol: "https",
         hostname: new URL(workerOrigin).hostname,
       },
+      {
+        protocol: "https",
+        hostname: "raw.githubusercontent.com",
+        pathname: "/abdelmonaim057-eng/SHOP/nextjs-vercel-ready/public/assets/**",
+      },
     ],
   },
   async rewrites() {
