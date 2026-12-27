@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title: "ND SHOP 22 — The Boutique Edit",
     description: "A considered edit for everyday elegance.",
     type: "website",
-    locale: "en_DZ",
+    locale: "ar_DZ",
   },
   icons: { icon: "/favicon.svg" },
 };
@@ -26,7 +26,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: ReactNode }>) {
   return (
-    <html lang="en" dir="ltr" suppressHydrationWarning>
+    <html lang="ar" dir="rtl" suppressHydrationWarning>
       <body>{children}</body>
     </html>
   );

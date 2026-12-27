@@ -211,7 +211,11 @@ export function Storefront({
   settings: StoreSettings;
 }) {
   const reduceMotion = useReducedMotion();
-  const [language, setLanguage] = useState<Language>("en");
+  const initialLanguage: Language =
+    settings.languageDefault === "ar" || settings.languageDefault === "fr" || settings.languageDefault === "en"
+      ? settings.languageDefault
+      : "ar";
+  const [language, setLanguage] = useState<Language>(initialLanguage);
   const [products, setProducts] = useState(initialProducts);
   const [storeSettings, setStoreSettings] = useState(settings);
   const [cart, setCart] = useState<CartItem[]>([]);

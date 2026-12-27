@@ -357,7 +357,8 @@ export const copy = {
 export type CopyKey = keyof typeof copy.en;
 
 export function translate(language: Language, key: CopyKey): string {
-  return copy[language][key] ?? copy.en[key];
+  const dictionary = copy[language] as Record<CopyKey, string>;
+  return dictionary[key] ?? copy.en[key];
 }
 
 export function categoryLabel(language: Language, category: string) {

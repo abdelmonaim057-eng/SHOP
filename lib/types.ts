@@ -27,6 +27,11 @@ export type Product = {
 };
 
 export type StoreSettings = {
+  languageDefault?: Language;
+  shopName?: string;
+  city?: string;
+  currency?: string;
+  deliveryMode?: string;
   announcementAr?: string;
   announcementFr?: string;
   announcementEn?: string;
